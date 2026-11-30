@@ -118,6 +118,12 @@ MLE = DataCamp ML Engineer track. PS = DataCamp Big Data with PySpark track
 (6 courses + 1 bonus project, ~25h — spread across M0, M1 and M3). SB = AWS Skill Builder.
 The DataCamp PMLE with Google Cloud track was dropped with the move to AWS.
 
+**Parallel track — LLM & agent foundations** (2027-01-16 → 2027-04-24, ~3h/week, lectures only):
+Karpathy (micrograd, makemore 3, GPT, tokenizer, LLM deep dive) → Stanford CS224N (selected) →
+Stanford CS336 (selected) → Berkeley LLM Agents MOOC + Agents book. Not part of this project's scope; it
+deepens the base behind M5. Notes go to a separate repo, `llm-foundations` (one page per lecture block).
+Weekly reminders live in `today` (track `LLM`, `source_key` `roadmap:LLM:wNN`).
+
 ### MC — AWS ML Engineer Associate (MLA-C02 beta) · 2026-11-26 → exam 2027-01-08
 Beta: code ME1-C02, US$75, 85 questions / 170 min (+30 min with the ESL accommodation), no
 retake during the beta, last bookable day 2027-01-13 (official). The standard MLA-C02 opens in all
@@ -209,7 +215,8 @@ security 24%. Project and DataCamp courses are paused until the exam; the book c
 An agent that answers "why was this application scored this way, and what would change it?" for
 an analyst or applicant. It **explains, never decides**: the score and reason codes come from the
 model (M3); the agent only reads them through tools.
-- **Study:** [ ] Agents book · [ ] Book ch. 11 (responsible AI) again
+- **Study:** [ ] Agents book · [ ] Book ch. 11 (responsible AI) again · Berkeley agents lectures and
+  `llm-foundations` notes from the parallel track (weeks 13–15 overlap the start of M5 on purpose)
 - **Build**
   - [ ] Tools: `get_score(application_id)`, `get_reason_codes(application_id)` (SHAP top-k), `get_feature_context(feature)` (definition + population distribution), `what_if(application_id, changes)` (re-scores via the model)
   - [ ] Guardrails: never cites a protected attribute, never invents a reason not in the SHAP output, declines to give approval advice
