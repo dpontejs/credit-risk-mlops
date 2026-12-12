@@ -9,8 +9,9 @@ and the current milestone plan in `docs/plans/` (now: `docs/plans/M0-foundation.
 - Commit messages in English (overrides the global pt-BR rule): `type: message`, no scope, no co-author lines.
 - Public repo: never commit data (`data/`), credentials or `kaggle.json`; notebooks without outputs.
 - Commands: `uv sync --all-groups` · `uv run pytest` · `uv run pre-commit run --all-files`.
-- Schedule reminders live in the `today` MCP (`source_key` `roadmap:...`); update or delete items, never duplicate them.
-  Dates are soft targets: follow the task order.
+- Order and pacing live in `~/career-roadmap/ROADMAP.md` (single study roadmap; this project is its ML/AI lane).
+  No dates. When Diego reports progress, follow the protocol in `~/career-roadmap/CLAUDE.md` (tick there and in the
+  `today` MCP, in the current stage's track `E<n>`).
 
 <!-- BEGIN AWS Agent Toolkit rules -->
 # AWS Guidance for the new AWS experience

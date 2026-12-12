@@ -1,6 +1,8 @@
 # credit-risk-mlops — Design & Roadmap
 
-> Status: approved · Created 2026-11-10 · Rescheduled 2026-11-23 · **Moved to AWS 2026-11-26** · Owner: Diego Ponte
+> Status: approved · Created 2026-11-10 · Moved to AWS 2026-11-26 · **Dates dropped 2026-12-12** · Owner: Diego Ponte
+> **Order and pacing now live in the single study roadmap, `~/career-roadmap/ROADMAP.md`** (ML/AI lane, stages E1–E8 and E13).
+> This file keeps the project design; phases run in the order below, without dates.
 > This file is both the project design and the living progress tracker.
 > Progress updates: tick the boxes and update the bars at the end of each milestone.
 
@@ -32,7 +34,7 @@ but does not replace real SageMaker/EMR runs.
 ## 2. Goals, non-goals, anti-goals
 
 **Goals**
-- Pass the **AWS MLA-C02** exam (beta, booked for 2027-01-08) before the project resumes.
+- Learn the **AWS MLA-C02** content through the project (each domain when the project uses it); the exam is an optional milestone after M3, with no date (decided 2026-12-12: no time for the January beta).
 - Cover the 9 lifecycle phases below, end to end, running on AWS.
 - Finish, alongside the project: the book *Designing Machine Learning Systems* (Chip Huyen), the
   DataCamp **Machine Learning Engineer** track and the DataCamp **Big Data with PySpark** track.
@@ -66,11 +68,8 @@ but does not replace real SageMaker/EMR runs.
   2026-11-26 on the **Free plan** (US$100 credits, plan expires 2027-05-26; nothing is charged
   while on it). It is upgraded to the Paid plan at M1 start, with a **spend limit** in AWS
   Settings (pauses the project when exceeded) on top of Budgets.
-- **Timebox:** certification sprint 2026-11-26 → 2027-01-08 (exam), then the project
-  2027-01-11 → 2027-04-04 (M0–M3). History: planned as 90 days ending 2027-02-08; paused on
-  2026-11-23 for the end of the semester; on 2026-11-26 the AWS exam took priority and the
-  project resumes after it. Daily availability is unpredictable, so dates are targets and tasks
-  follow plan order: if a milestone slips, re-plan the next ones instead of silently extending.
+- **No timebox** (since 2026-12-12): a continuous project. Phases follow plan order; history of earlier
+  date plans is in git.
 - **After M3:** nothing keeps running in the cloud. All resources are destroyed with Terraform;
   the README keeps recorded results (screenshots, metrics, costs) and the system can be stood up
   again on demand.
@@ -118,40 +117,14 @@ MLE = DataCamp ML Engineer track. PS = DataCamp Big Data with PySpark track
 (6 courses + 1 bonus project, ~25h — spread across M0, M1 and M3). SB = AWS Skill Builder.
 The DataCamp PMLE with Google Cloud track was dropped with the move to AWS.
 
-**Parallel track — LLM & agent foundations** (2027-01-16 → 2027-04-24, ~3h/week, lectures only):
-Karpathy (micrograd, makemore 3, GPT, tokenizer, LLM deep dive) → Stanford CS224N (selected) →
-Stanford CS336 (selected) → Berkeley LLM Agents MOOC + Agents book. Not part of this project's scope; it
-deepens the base behind M5. Notes go to a separate repo, `llm-foundations` (one page per lecture block).
-Weekly reminders live in `today` (track `LLM`, `source_key` `roadmap:LLM:wNN`).
+**LLM & agent foundations** (Karpathy, CS224N, CS336, Berkeley): spread across the stages of the career
+roadmap; notes go to the separate repo `llm-foundations`.
 
-### MC — AWS ML Engineer Associate (MLA-C02 beta) · 2026-11-26 → exam 2027-01-08
-Beta: code ME1-C02, US$75, 85 questions / 170 min (+30 min with the ESL accommodation), no
-retake during the beta, last bookable day 2027-01-13 (official). The standard MLA-C02 opens in all
-languages on 2027-01-14 (US$150). Domains: data preparation 28%, model and
-foundation-model development 24%, deployment and orchestration 24%, operations, monitoring and
-security 24%. Project and DataCamp courses are paused until the exam; the book continues.
-- **Phase 0 — Diagnosis** (until 2026-12-09, light, during the semester)
-  - [x] ESL +30 min accommodation approved (2026-11-26, never expires)
-  - [ ] Book ME1-C02 for 2027-01-08 (on 2026-12-01, so the payment falls on the next card bill)
-  - [ ] Read the official MLA-C02 exam guide; take SB's free official practice questions cold
-  - [ ] SB Exam Prep Plan (ML Engineer Associate), in short sessions
-  - [ ] Book ch. 7–9 (deployment, data distribution shifts, continual learning)
-- **Phase 1 — Content** (2026-12-10 → 2026-12-24)
-  - [ ] Domain 1: Glue, Athena, EMR, Kinesis, Data Wrangler, Feature Store · Book ch. 4–5
-  - [ ] Domain 2: SageMaker training (built-in algorithms, script mode, automatic model tuning, MLflow)
-  - [ ] Domain 2: Bedrock, RAG, embeddings, fine-tuning, agents · Agents book (relevant chapters)
-  - [ ] Domain 3: endpoints, Batch Transform, SageMaker Pipelines, Step Functions / MWAA, CI/CD
-  - [ ] Domain 4: Model Monitor, Clarify, CloudWatch, IAM / KMS / VPC, cost
-- **Phase 2 — Review** (2026-12-26 → 2027-01-01, normal pace)
-  - [ ] SageMaker and Bedrock FAQs; weak spots from the diagnosis
-  - [ ] Tutorials Dojo practice exam 1 + review every mistake
-- **Phase 3 — Practice exams** (2027-01-02 → 2027-01-07)
-  - [ ] SB official practice exam + labs (annual subscription free via AWS Student Rewards, active until 2026-11-26 → 2027-11-26)
-  - [ ] Tutorials Dojo practice exam 2; target > 80% before the exam
-- **Exam:** [ ] 2027-01-08 (reschedule window up to 2027-01-13)
-- **Post:** the certification + how the project will use each domain.
+### MC — AWS ML Engineer Associate (MLA-C02)
+No exam date. The Skill Builder courses and domain reviews are interleaved with M0–M3 in the career
+roadmap; the exam is an optional milestone after M3. Notes in `~/aws-mla-c02-prep`.
 
-### M0 — Foundation · 2026-11-10 → 2027-01-24 (paused 2026-11-18 → 2027-01-10; local only)
+### M0 — Foundation
 - **Study**
   - [x] Book ch. 1–2 (overview, ML systems design)
   - [ ] PS: Introduction to PySpark, Big Data Fundamentals with PySpark
@@ -164,7 +137,7 @@ security 24%. Project and DataCamp courses are paused until the exam; the book c
 - **Done when:** CI is green on an empty-but-tested package; EDA explains every table and join key.
 - **Post:** why this project, and what I plan to learn.
 
-### M1 — End to end *(first CV-ready version)* · 2027-01-25 → 2027-02-28 (5 weeks)
+### M1 — End to end *(first CV-ready version)*
 - **Setup:** [ ] Upgrade the AWS project to the Paid plan + spend limit + Budgets + Cost Anomaly Detection + Terraform state bucket + GitHub OIDC role
 - **Phase 1 — Data + PySpark**
   - Study: [ ] Book ch. 3 · [ ] MLE: ETL and ELT in Python · [ ] PS: Cleaning Data with PySpark, Feature Engineering with PySpark
@@ -192,7 +165,7 @@ security 24%. Project and DataCamp courses are paused until the exam; the book c
   - Done when: README shows measured p95 and cost; endpoint teardown is one command.
 - **Post (one per phase):** what I built + the book chapter behind it.
 
-### M2 — Production · 2027-03-01 → 2027-03-21 (3 weeks)
+### M2 — Production
 - **Phase 7 — Monitoring**
   - Study: [ ] Book ch. 8 · [ ] MLE: Monitoring Machine Learning Concepts, Monitoring Machine Learning in Python
   - Build: [ ] simulated production traffic with injected drift and delayed labels · [ ] drift + performance monitors · [ ] CloudWatch alarms
@@ -202,7 +175,7 @@ security 24%. Project and DataCamp courses are paused until the exam; the book c
   - Build: [ ] canary with traffic shifting + rollback · [ ] drift-triggered retraining · [ ] 2+ simulated incidents with runbook and post-mortem
   - Done when: each incident has a timeline, root cause, fix and prevention written up.
 
-### M3 — Polish & responsible AI · 2027-03-22 → 2027-04-04 (2 weeks)
+### M3 — Polish & responsible AI
 - **Phase 9 — Engineering**
   - Study: [ ] Book ch. 11 · [ ] SB: SageMaker Clarify / responsible AI content
   - Build: [ ] all infra in Terraform · [ ] SHAP reason codes in responses · [ ] fairness report · [ ] final README (architecture diagram, decisions, cost, latency)
@@ -211,7 +184,7 @@ security 24%. Project and DataCamp courses are paused until the exam; the book c
   - [ ] MLE / PS: any course not yet ticked (bonus projects optional)
 - **Done when:** a stranger can stand the whole system up from the README; `terraform destroy` leaves the bill at zero.
 
-### M5 — Explanation agent *(optional extension)* · 2027-04-05 → 2027-05-02 (4 weeks)
+### M5 — Explanation agent *(optional extension)*
 An agent that answers "why was this application scored this way, and what would change it?" for
 an analyst or applicant. It **explains, never decides**: the score and reason codes come from the
 model (M3); the agent only reads them through tools.
@@ -228,21 +201,22 @@ model (M3); the agent only reads them through tools.
 
 ## 7. Progress
 
-| Milestone | Target end | Status |
-|---|---|---|
-| MC AWS MLA-C02 | 2027-01-08 (exam) | ◐ in progress |
-| M0 Foundation | 2027-01-24 | ◐ paused until 2027-01-11 (skeleton + CI done, PR open) |
-| M1 End to end | 2027-02-28 | ☐ not started |
-| M2 Production | 2027-03-21 | ☐ not started |
-| M3 Polish | 2027-04-04 | ☐ not started |
-| M5 Explanation agent *(optional)* | 2027-05-02 | ☐ not started |
+| Milestone | Status |
+|---|---|
+| MC AWS MLA-C02 | ◐ content interleaved with M0–M3; exam optional, no date |
+| M0 Foundation | ◐ skeleton + CI done; EDA and AWS layout left (career roadmap E1) |
+| M1 End to end | ☐ (E2–E6) |
+| M2 Production | ☐ (E7) |
+| M3 Polish | ☐ (E8) |
+| M5 Explanation agent *(optional)* | ☐ (E13) |
 
 Book: 2/11 chapters · MLE track: 0 courses · PySpark track: 0/6 courses · MLA-C02: not booked
 
 ## 8. Left to the builder (decided per phase plan)
 
 - Exact feature set and Spark job layout; LightGBM vs XGBoost.
-- Serving container: SageMaker prebuilt framework container vs custom FastAPI container.
+- ~~Serving container~~ decided 2026-12-12: custom FastAPI container that honors the request/response
+  contract defined by `lending-platform` and runs its consumer contract tests in CI (Phase 6).
 - SageMaker Model Monitor vs Evidently (or both) for drift.
 - How drift and label delay are simulated (Home Credit has no timestamps) — settled in the Phase 1 plan.
 - Whether SageMaker Feature Store is used or S3 + Glue Catalog tables suffice.
